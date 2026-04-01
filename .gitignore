@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv
+venv/
+ENV/
+
+# Traces and training data
+*.jsonl
+!examples/*.jsonl
+intermediate/
+distillation_report.*
+comparison.json
+premium_demo_report.*
+
+# Distribution / Repositories
+/dist/
+/build/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Tests and Coverage
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment
+.env
+.secrets
+.envrc
+
+# OS
+.DS_Store
+Thumbs.db
